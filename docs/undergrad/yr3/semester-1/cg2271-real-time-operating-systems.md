@@ -6,6 +6,7 @@
 * **Target audience**: NUS Year 2 CEG Students
 * **Purpose of the Course:** On one hand, to understand how operating systems actually work; on the other hand, to gain hands-on experience with ARM microcontroller programming (by which I mean learning how to control hardware peripherals, such as UART, by reading from and writing to their registers).
 * **Notes Content**: View the [CG2271 Notes](https://app.gitbook.com/o/MnEKr5A4lYXtOfhoXGj5/s/U2H1IohCa1n4UnV3qHk8/)
+  * [CG2271-Cheatsheet](../../../../undergrad-nus/Y3S1/CG2271/CG2271-Cheatsheet): Here, you'll find the cheatsheet I created and used throughout the course, summarizing key concepts and methods for quick reference.
 
 I took this course in AY26/27 Semester 1 mainly to gain an understanding of the Operating Systems abstraction in the computer system! (Yo, the [8 abstractions from DDCA](https://app.gitbook.com/s/jTJFBPtKk6NwweAooH53/textbook/from-zero-to-one#abstraction) come here again!)
 

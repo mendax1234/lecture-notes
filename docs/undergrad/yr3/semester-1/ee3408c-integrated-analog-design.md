@@ -6,6 +6,7 @@
 * **Target audience**: NUS Year 3 EE/CEG Students
 * **Purpose of the course**: To provide students with a glimpse of how to use Cadence Virtuoso to design simple analog circuits, like amplifier, etc.
 * **Notes Content**: View the [EE3408C Notes](https://app.gitbook.com/o/MnEKr5A4lYXtOfhoXGj5/s/UBWYdYYwvkB8gDH5SdEC/)
+  * [EE3408C-Cheatsheet](../../../../undergrad-nus/Y3S1/EE3408C/EE3408C-Cheatsheet): Here, you'll find the cheatsheet I created and used throughout the course, summarizing key concepts and methods for quick reference.
 
 I took this course in AY26/27 Semester 1 mainly to gain an understanding of the analog abstraction in the computer system! (The [8 abstractions from DDCA](https://app.gitbook.com/s/jTJFBPtKk6NwweAooH53/textbook/from-zero-to-one#abstraction) come here again!)
 
